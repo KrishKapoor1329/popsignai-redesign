@@ -1,0 +1,36 @@
+PopSign ASL v2.1 (Georgia Tech + NTID), CC BY 4.0. https://signdata.cc.gatech.edu/view/datasets/popsign_v2_1/
+Each clip: one video from signer 2f35, game category, re-encoded to 360x480 H.264 without audio. juice.mp4 trimmed to start at 3.6s.
+Base URL: https://signdata.cc.gatech.edu/data/popsign_v2_1/game/
+
+red train/red/2f35-red-2023_01_23_13_14_37.361-0.mp4
+yellow train/yellow/2f35-yellow-2023_01_23_13_14_37.361-0.mp4
+blue train/blue/2f35-blue-2023_01_23_13_27_30.243-0.mp4
+green train/green/2f35-green-2023_01_25_01_31_13.918-0.mp4
+orange train/orange/2f35-orange-2023_01_25_01_17_15.052-0.mp4
+brown train/brown/2f35-brown-2023_01_25_01_43_52.459-0.mp4
+black train/black/2f35-black-2023_01_25_01_35_24.281-1.mp4
+white train/white/2f35-white-2023_01_23_13_22_33.168-0.mp4
+dad train/dad/2f35-dad-2023_01_25_01_43_06.526-0.mp4
+mom train/mom/2f35-mom-2023_01_25_01_30_13.745-0.mp4
+sister train/sister/2f35-sister-2023_10_27_22_33_17.847-1.mp4
+brother train/brother/2f35-brother-2023_01_25_01_28_27.507-0.mp4
+baby train/baby/2f35-baby-2023_10_27_22_33_17.847-1.mp4
+grandma train/grandma/2f35-grandma-2023_01_23_13_16_41.909-0.mp4
+grandpa train/grandpa/2f35-grandpa-2023_01_23_13_21_28.658-0.mp4
+aunt train/aunt/2f35-aunt-2023_01_25_01_19_19.809-0.mp4
+owl train/owl/2f35-owl-2023_01_23_13_21_28.658-0.mp4
+elephant train/elephant/2f35-elephant-2023_01_23_13_26_32.905-0.mp4
+cat train/cat/2f35-cat-2023_01_23_13_21_28.658-0.mp4
+dog train/dog/2f35-dog-2023_01_23_13_17_46.428-0.mp4
+bird train/bird/2f35-bird-2023_01_23_13_18_55.150-0.mp4
+fish train/fish/2f35-fish-2023_01_25_01_44_27.712-0.mp4
+horse train/horse/2f35-horse-2023_01_23_13_19_42.801-0.mp4
+cow train/cow/2f35-cow-2023_01_23_13_20_36.890-0.mp4
+apple train/apple/2f35-apple-2023_01_25_01_18_13.917-0.mp4
+milk train/milk/2f35-milk-2023_01_23_13_24_16.244-0.mp4
+water train/water/2f35-water-2023_01_25_01_58_19.720-0.mp4
+cheese train/cheese/2f35-cheese-2023_10_18_14_26_53.005-1.mp4
+juice train/juice/2f35-juice-2023_10_27_22_22_15.924-1.mp4
+pizza train/pizza/2f35-pizza-2023_01_23_13_21_28.658-0.mp4
+cereal train/cereal/2f35-cereal-2023_01_25_01_17_15.052-0.mp4
+carrot train/carrot/2f35-carrot-2023_01_23_13_25_24.217-0.mp4

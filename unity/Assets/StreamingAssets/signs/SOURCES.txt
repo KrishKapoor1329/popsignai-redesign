@@ -1,0 +1,8 @@
+Sign videos: the PopSign game's own clips (Georgia Tech Center for Accessible Technology in Sign).
+Source repo: https://github.com/agbehrend/PopSign (branch AppleSiliconiOS), fork of dimitrikosmakos/PopSign.
+License: MIT, Copyright (c) 2020 Madeleine Goebel.
+Path: Assets/StreamingAssets/MacarthurBates/AllWords/<Category>/<word>.mp4
+Re-encoded here: 1280x720 -> 640x360 H.264 CRF 28, audio removed.
+Renamed: dad <- People/father, mom <- People/mother, grandma <- People/grandmother, grandpa <- People/grandfather.
+water <- FoodAndDrink/water (the drink sign), orange <- FoodAndDrink/orange.
+Previous clips (PopSign ASL v2.1 dataset, CC BY 4.0) are kept in Archive/signs_popsign_v2_1.
